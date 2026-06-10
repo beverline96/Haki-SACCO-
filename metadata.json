@@ -1,0 +1,6 @@
+{
+  "name": "Haki SACCO AI Model",
+  "description": "Ethical AI agent ecosystem for unbiased, SASRA-compliant informal business loan approvals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
